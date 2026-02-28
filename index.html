@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greeting App</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="animation-container" aria-hidden="true"></div>
+
+  <main class="card">
+    <h1 class="title">Welcome</h1>
+    <form id="greet-form" novalidate>
+      <label for="name-input">Enter Your Name</label>
+      <input
+        type="text"
+        id="name-input"
+        placeholder="Type your name here"
+        autocomplete="name"
+        maxlength="50"
+      />
+      <button type="submit" id="greet-btn">Greet</button>
+    </form>
+    <p id="greeting-output" class="greeting-output" aria-live="polite"></p>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
